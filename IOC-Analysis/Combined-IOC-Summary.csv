@@ -1,0 +1,7 @@
+﻿Case_ID,Indicator_Type,Indicator,Source,Malicious_Detections,Suspicious_Detections,Abuse_Score,Assessment
+PHISH-001,IP,76.223.181.83,VirusTotal and AbuseIPDB,0,Not recorded,0,Low reputation risk
+PHISH-001,Domain,internshala.com,Email Header,N/A,N/A,N/A,Likely legitimate sender
+PHISH-002,IP,209.85.220.41,VirusTotal and AbuseIPDB,0,0,0,Shared Google infrastructure
+PHISH-002,Domain,edufyitech.in,VirusTotal,1,1,N/A,Suspicious - further verification required
+PHISH-002,Domain,forms.gle,VirusTotal,1,0,N/A,Shared service - specific form unverified
+PHISH-002,URL,forms[.]gle/[REDACTED],URL Analysis,N/A,N/A,N/A,Suspicious context - phishing unconfirmed

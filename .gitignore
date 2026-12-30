@@ -1,0 +1,25 @@
+# Private email evidence
+Sample-Emails/
+Email-Headers/
+
+# Unreviewed screenshots
+Screenshot/
+
+# Sensitive URL evidence
+*Extracted-URLs*
+*URL-Analysis.txt
+
+# API credentials and secrets
+.env
+.env.*
+*API-Key*
+*credentials*
+*secrets*
+
+# Archives and temporary files
+*.zip
+*.eml
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
